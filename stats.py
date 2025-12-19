@@ -13,3 +13,11 @@ def get_char_count(text):
             char_counts[char] += 1
     return char_counts
 
+
+def sort_list_of_dicts(char_count):
+    list_of_dicts = []
+    for char, count in char_count.items():
+        list_of_dicts.append({"char": char, "num": count})
+    list_of_dicts.sort(key=lambda d: d["num"], reverse=True)
+    return list_of_dicts
+
